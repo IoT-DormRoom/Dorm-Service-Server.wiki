@@ -15,7 +15,11 @@ module.exports.ingredient = {
     foodId: {                                                                   
         type: 'string',                                                         
         required: true                                                          
-    },                                                                          
+    },         
+    foodName: {
+        type: 'string',
+        required: true
+    },                                                                 
     quantity: {                                                                 
         type: 'number',                                                         
         required: true                                                          
